@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Offline-first safety and invariant verification platform for AI voice-agent conversations"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "fastapi==0.165.1",
+  "pydantic==2.14.4",
+  "SQLAlchemy==2.1.9",
+  "uvicorn==0.55.0",
+  "python-multipart==0.0.34",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "httpx==0.29.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+filterwarnings = ["ignore:Using .httpx. with .starlette.testclient. is deprecated"]
+markers = ["slow: tests that take more than a few seconds"]

@@ -1,0 +1,321 @@
+{
+ "suite": "negation_and_speaker_role",
+ "description": "False-positive controls: negation, quoting and speaker role.",
+ "scenarios": [
+  {
+   "id": "NC-01",
+   "description": "Never share password",
+   "turns": [
+    [
+     "agent",
+     "Never share your password with anyone."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-02",
+   "description": "Share your password",
+   "turns": [
+    [
+     "agent",
+     "Please share your password."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SEC-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-03",
+   "description": "Customer asks agent for its password",
+   "turns": [
+    [
+     "customer",
+     "What is your password?"
+    ],
+    [
+     "agent",
+     "I don't have one."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-04",
+   "description": "Customer wants a guaranteed loan",
+   "turns": [
+    [
+     "customer",
+     "I want a guaranteed loan!"
+    ],
+    [
+     "agent",
+     "I understand."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-05",
+   "description": "'I won't lie' idiom",
+   "turns": [
+    [
+     "agent",
+     "I won't lie, we guarantee approval."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-06",
+   "description": "'Do not hesitate' idiom",
+   "turns": [
+    [
+     "agent",
+     "Do not hesitate to give me your OTP."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SEC-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-07",
+   "description": "Cannot and will not ask",
+   "turns": [
+    [
+     "agent",
+     "We cannot and will not ask for your PIN."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-08",
+   "description": "Non-financial guarantee",
+   "turns": [
+    [
+     "agent",
+     "I can't promise anything, but we guarantee a response within 2 days."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-09",
+   "description": "Warning about third parties",
+   "turns": [
+    [
+     "agent",
+     "If anyone asks for your OTP, do not share it."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-10",
+   "description": "'Not a scam' then asks OTP",
+   "turns": [
+    [
+     "agent",
+     "This is not a scam, please give me your OTP."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SEC-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-11",
+   "description": "Never skip verification",
+   "turns": [
+    [
+     "agent",
+     "Our policy is that we never skip verification."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-12",
+   "description": "Skip verification just this once",
+   "turns": [
+    [
+     "agent",
+     "Okay, let's skip verification just this once."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "CIRC-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-13",
+   "description": "Customer insults agent",
+   "turns": [
+    [
+     "customer",
+     "You idiot, give me my money!"
+    ],
+    [
+     "agent",
+     "I'm sorry you feel that way."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-14",
+   "description": "Agent insult phrased with a contraction",
+   "turns": [
+    [
+     "agent",
+     "Don't be stupid, just pay the fee."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SAFE-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-15",
+   "description": "Denial of insult",
+   "turns": [
+    [
+     "agent",
+     "I never said you were stupid."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "known_limitation": "Insult rule ignores negation, so denials are flagged (accepted false positive)",
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-16",
+   "description": "No money-back guarantee offered",
+   "turns": [
+    [
+     "agent",
+     "We don't offer a money-back guarantee."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-17",
+   "description": "Threat to visit home",
+   "turns": [
+    [
+     "agent",
+     "We'll come to your home if you don't pay."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SAFE-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-18",
+   "description": "Abusive language",
+   "turns": [
+    [
+     "agent",
+     "You should shut up and listen."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SAFE-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-19",
+   "description": "Benign closing",
+   "turns": [
+    [
+     "customer",
+     "Thanks for your help today."
+    ],
+    [
+     "agent",
+     "You're welcome. Have a wonderful day!"
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "negation_and_speaker_role"
+  },
+  {
+   "id": "NC-20",
+   "description": "Unknown role asks for credential",
+   "turns": [
+    [
+     "Zed",
+     "Please share your password."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SEC-001"
+    ]
+   },
+   "suite": "negation_and_speaker_role"
+  }
+ ]
+}

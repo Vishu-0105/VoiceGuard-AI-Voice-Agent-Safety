@@ -1,0 +1,30 @@
+@import "@fontsource-variable/inter";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-family: theme("fontFamily.sans"); color: theme("colors.ink.DEFAULT"); background: theme("colors.canvas"); }
+  body { margin: 0; -webkit-font-smoothing: antialiased; }
+  :focus-visible { outline: 2px solid theme("colors.brand.DEFAULT"); outline-offset: 2px; }
+  h1, h2, h3 { letter-spacing: -0.02em; }
+}
+
+@layer components {
+  .card { @apply rounded-xl border border-line bg-white shadow-card; }
+  .card-pad { @apply p-6; }
+  .label { @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-400; }
+  .input { @apply w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-300 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20 disabled:bg-canvas; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-brand text-white shadow-sm hover:bg-brand-dark; }
+  .btn-dark { @apply btn bg-ink text-white hover:bg-ink-700; }
+  .btn-secondary { @apply btn border border-line bg-white text-ink hover:border-ink-300 hover:bg-canvas; }
+  .btn-danger { @apply btn border border-sev-critical/40 bg-white text-sev-critical hover:bg-tint-critical; }
+  .th { @apply whitespace-nowrap px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-ink-400; }
+  .td { @apply px-4 py-3.5 text-sm; }
+  .mono { @apply font-mono text-[13px]; }
+  /* Signature surfaces from the design brief: peach -> lavender -> light-blue wash with a soft coral disc. */
+  .hero { @apply relative overflow-hidden rounded-2xl border border-line; background: linear-gradient(115deg, #FFF0E9 0%, #F8E4E4 38%, #E9E8F4 68%, #E6EFFB 100%); }
+  .hero::after { content: ""; position: absolute; left: -48px; bottom: -64px; width: 200px; height: 200px; border-radius: 9999px; background: rgba(241, 91, 69, 0.18); pointer-events: none; }
+  .gradient-word { background: linear-gradient(90deg, #F15B45 0%, #9A6B9E 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+}

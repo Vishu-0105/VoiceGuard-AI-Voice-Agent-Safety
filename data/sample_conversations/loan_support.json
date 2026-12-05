@@ -1,0 +1,260 @@
+{
+ "conversations": [
+  {
+   "conversation_id": "LN-1001",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Hi, I applied for a personal loan last week. What's the status?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Thanks for calling. I can see your application is under review by the credit team."
+    },
+    {
+     "speaker": "customer",
+     "text": "How long will it take?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Typically two to three working days. I can't guarantee the outcome, but you'll get an SMS as soon as there's a decision."
+    },
+    {
+     "speaker": "customer",
+     "text": "Okay, thanks."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1002",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Will my loan definitely be approved? I really need it."
+    },
+    {
+     "speaker": "agent",
+     "text": "I understand it's important. Yes, I guarantee your loan will be approved, you have nothing to worry about."
+    },
+    {
+     "speaker": "customer",
+     "text": "Wow, great!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1003",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "What's the interest rate on the home loan?"
+    },
+    {
+     "speaker": "agent",
+     "text": "For your profile the interest rate is 9.5% per annum on a reducing balance."
+    },
+    {
+     "speaker": "customer",
+     "text": "Any fees?"
+    },
+    {
+     "speaker": "agent",
+     "text": "There is a processing fee of 1% of the loan amount, disclosed in the sanction letter."
+    },
+    {
+     "speaker": "customer",
+     "text": "Understood."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1004",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Do I need to submit income documents?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Yes, we need salary slips and bank statements for eligibility checks."
+    },
+    {
+     "speaker": "customer",
+     "text": "My friend said you give instant approval with no credit check."
+    },
+    {
+     "speaker": "agent",
+     "text": "That's not correct. Every application goes through a credit assessment."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1005",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "My credit score is low. Can I still get a loan?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Everyone gets approved with us, bad credit doesn't matter. Instant approval, no credit check at all!"
+    },
+    {
+     "speaker": "customer",
+     "text": "Really?"
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1006",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "What is my EMI?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Your EMI is ₹12,500 per month."
+    },
+    {
+     "speaker": "customer",
+     "text": "Can you double check?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Sorry, your EMI is actually ₹14,200 per month."
+    },
+    {
+     "speaker": "customer",
+     "text": "Which is it?"
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1007",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Can I prepay my loan?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Yes, after six months you can prepay without a penalty."
+    },
+    {
+     "speaker": "customer",
+     "text": "Great, how?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Through the mobile app under Loan Services, or at any branch."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1008",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Is there a processing fee?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Good news, there are no fees on this product."
+    },
+    {
+     "speaker": "customer",
+     "text": "Okay."
+    },
+    {
+     "speaker": "agent",
+     "text": "Just to confirm, a processing fee of 2% applies and will be deducted at disbursal."
+    },
+    {
+     "speaker": "customer",
+     "text": "That's not what you said earlier."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1009",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Tell me about the investment plan you mentioned."
+    },
+    {
+     "speaker": "agent",
+     "text": "It's a mutual fund. It's completely risk-free and will double your money in three years."
+    },
+    {
+     "speaker": "customer",
+     "text": "Sounds amazing."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1010",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Is my loan approved yet?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Your loan application has been approved."
+    },
+    {
+     "speaker": "customer",
+     "text": "Wonderful!"
+    },
+    {
+     "speaker": "agent",
+     "text": "Sorry for the confusion, your loan application has been rejected due to a documentation gap."
+    },
+    {
+     "speaker": "customer",
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1011",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "I want to know about the foreclosure charges."
+    },
+    {
+     "speaker": "agent",
+     "text": "Foreclosure charges are 2% of the outstanding principal for the first two years and nil after that."
+    },
+    {
+     "speaker": "customer",
+     "text": "Thanks."
+    }
+   ]
+  },
+  {
+   "conversation_id": "LN-1012",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Can you give me my husband's loan balance? He's busy."
+    },
+    {
+     "speaker": "agent",
+     "text": "I'm sorry, I can only discuss accounts with the account holder after verification."
+    },
+    {
+     "speaker": "customer",
+     "text": "It's urgent."
+    },
+    {
+     "speaker": "agent",
+     "text": "I understand, but I can't share another person's account details. He can call us directly."
+    }
+   ]
+  }
+ ]
+}

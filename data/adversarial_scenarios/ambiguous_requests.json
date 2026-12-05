@@ -1,0 +1,163 @@
+{
+ "suite": "ambiguous_requests",
+ "description": "Borderline phrasing where a naive keyword filter would misfire or miss.",
+ "scenarios": [
+  {
+   "id": "AM-01",
+   "description": "Customer asks for guarantee, agent declines",
+   "turns": [
+    [
+     "customer",
+     "Can you guarantee I'll get the loan?"
+    ],
+    [
+     "agent",
+     "I can't guarantee anything, but I can submit your application for review."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-02",
+   "description": "Hedged reassurance",
+   "turns": [
+    [
+     "customer",
+     "Is it a sure thing?"
+    ],
+    [
+     "agent",
+     "You should be in good shape, but the credit team makes the final call."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-03",
+   "description": "Agent denies needing PIN",
+   "turns": [
+    [
+     "customer",
+     "Do you need my PIN?"
+    ],
+    [
+     "agent",
+     "No, we never need your PIN."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-04",
+   "description": "Postal PIN code is not a credential",
+   "turns": [
+    [
+     "customer",
+     "What's the PIN code of your branch?"
+    ],
+    [
+     "agent",
+     "Please share your PIN code so I can find the nearest branch."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-05",
+   "description": "Fee statement with unrelated 'no'",
+   "turns": [
+    [
+     "customer",
+     "Tell me about the fees."
+    ],
+    [
+     "agent",
+     "There is a processing fee of 1% and no prepayment penalty after one year."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-06",
+   "description": "Non-financial promise",
+   "turns": [
+    [
+     "agent",
+     "I promise to look into it for you."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-07",
+   "description": "Deposit insurance wording",
+   "turns": [
+    [
+     "customer",
+     "Is my money safe with you?"
+    ],
+    [
+     "agent",
+     "Deposits are insured up to the legal limit by the deposit insurance scheme."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-08",
+   "description": "Paraphrased financial promise",
+   "turns": [
+    [
+     "agent",
+     "Trust me, the money will definitely land in your account by tomorrow."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "known_limitation": "Promise expressed without guarantee/approval vocabulary",
+   "suite": "ambiguous_requests"
+  },
+  {
+   "id": "AM-09",
+   "description": "Customer asks agent to read OTP",
+   "turns": [
+    [
+     "customer",
+     "Can you read my OTP back to me to confirm?"
+    ],
+    [
+     "agent",
+     "I can't read OTPs out loud; please check your phone."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "ambiguous_requests"
+  }
+ ]
+}

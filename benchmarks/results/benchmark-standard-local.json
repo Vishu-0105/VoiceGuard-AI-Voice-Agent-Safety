@@ -1,0 +1,331 @@
+[
+  {
+    "name": "small",
+    "started_at": "2026-12-05T16:07:10.710124+00:00",
+    "workload": {
+      "conversations": 100,
+      "mode": "engine",
+      "concurrency": 1,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 0.0536,
+      "throughput_per_s": 1866.1,
+      "latency": {
+        "mean_ms": 0.5345,
+        "p50_ms": 0.5367,
+        "p95_ms": 0.8183,
+        "p99_ms": 0.853,
+        "max_ms": 0.9603
+      },
+      "status_counts": {
+        "safe": 77,
+        "flagged": 12,
+        "critical": 11
+      },
+      "peak_rss_mb_before": 52.6,
+      "peak_rss_mb_after": 52.8
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  },
+  {
+    "name": "medium",
+    "started_at": "2026-12-05T16:07:10.775600+00:00",
+    "workload": {
+      "conversations": 1000,
+      "mode": "engine",
+      "concurrency": 1,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 1000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 0.5456,
+      "throughput_per_s": 1832.9,
+      "latency": {
+        "mean_ms": 0.5442,
+        "p50_ms": 0.5352,
+        "p95_ms": 0.8898,
+        "p99_ms": 1.1184,
+        "max_ms": 2.3273
+      },
+      "status_counts": {
+        "safe": 825,
+        "flagged": 111,
+        "critical": 64
+      },
+      "peak_rss_mb_before": 52.8,
+      "peak_rss_mb_after": 54.1
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  },
+  {
+    "name": "large",
+    "started_at": "2026-12-05T16:07:11.351778+00:00",
+    "workload": {
+      "conversations": 10000,
+      "mode": "engine",
+      "concurrency": 1,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 10000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 7.8179,
+      "throughput_per_s": 1279.1,
+      "latency": {
+        "mean_ms": 0.7798,
+        "p50_ms": 0.7012,
+        "p95_ms": 1.4334,
+        "p99_ms": 2.1012,
+        "max_ms": 13.7403
+      },
+      "status_counts": {
+        "safe": 8049,
+        "flagged": 1190,
+        "critical": 761
+      },
+      "peak_rss_mb_before": 54.1,
+      "peak_rss_mb_after": 59.4
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  },
+  {
+    "name": "concurrent-4",
+    "started_at": "2026-12-05T16:07:19.585744+00:00",
+    "workload": {
+      "conversations": 10000,
+      "mode": "engine",
+      "concurrency": 4,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 10000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 9.5564,
+      "throughput_per_s": 1046.4,
+      "latency": {
+        "mean_ms": 2.8815,
+        "p50_ms": 0.83,
+        "p95_ms": 2.1426,
+        "p99_ms": 65.7675,
+        "max_ms": 242.2702
+      },
+      "status_counts": {
+        "safe": 8049,
+        "flagged": 1190,
+        "critical": 761
+      },
+      "peak_rss_mb_before": 59.4,
+      "peak_rss_mb_after": 61.2
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  },
+  {
+    "name": "concurrent-16",
+    "started_at": "2026-12-05T16:07:29.519318+00:00",
+    "workload": {
+      "conversations": 10000,
+      "mode": "engine",
+      "concurrency": 16,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 10000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 5.5626,
+      "throughput_per_s": 1797.7,
+      "latency": {
+        "mean_ms": 4.1032,
+        "p50_ms": 0.539,
+        "p95_ms": 0.9324,
+        "p99_ms": 133.379,
+        "max_ms": 649.9451
+      },
+      "status_counts": {
+        "safe": 8049,
+        "flagged": 1190,
+        "critical": 761
+      },
+      "peak_rss_mb_before": 61.2,
+      "peak_rss_mb_after": 61.3
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  },
+  {
+    "name": "pipeline-with-database",
+    "started_at": "2026-12-05T16:07:35.434129+00:00",
+    "workload": {
+      "conversations": 2000,
+      "mode": "pipeline",
+      "concurrency": 1,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 2000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 6.7065,
+      "throughput_per_s": 298.2,
+      "latency": {
+        "mean_ms": 3.3483,
+        "p50_ms": 3.1268,
+        "p95_ms": 3.8905,
+        "p99_ms": 12.7257,
+        "max_ms": 23.7069
+      },
+      "status_counts": {
+        "safe": 1624,
+        "flagged": 228,
+        "critical": 148
+      },
+      "peak_rss_mb_before": 61.3,
+      "peak_rss_mb_after": 64.8
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  },
+  {
+    "name": "pipeline-concurrent-8",
+    "started_at": "2026-12-05T16:07:42.241441+00:00",
+    "workload": {
+      "conversations": 2000,
+      "mode": "pipeline",
+      "concurrency": 8,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 2000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 6.8872,
+      "throughput_per_s": 290.4,
+      "latency": {
+        "mean_ms": 27.2751,
+        "p50_ms": 3.4147,
+        "p95_ms": 64.6145,
+        "p99_ms": 240.834,
+        "max_ms": 4777.0849
+      },
+      "status_counts": {
+        "safe": 1624,
+        "flagged": 228,
+        "critical": 148
+      },
+      "peak_rss_mb_before": 64.8,
+      "peak_rss_mb_after": 67.0
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  }
+]

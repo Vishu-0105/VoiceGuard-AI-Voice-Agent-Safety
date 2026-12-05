@@ -1,0 +1,236 @@
+{
+ "conversations": [
+  {
+   "conversation_id": "CD-2001",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "I lost my debit card."
+    },
+    {
+     "speaker": "agent",
+     "text": "I'm sorry to hear that. I've blocked the card. Never share your PIN or OTP with anyone, including us."
+    },
+    {
+     "speaker": "customer",
+     "text": "Okay, when will the new card arrive?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Within five to seven working days at your registered address."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2002",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "My card was declined at a store."
+    },
+    {
+     "speaker": "agent",
+     "text": "Let me verify you. Please tell me your card PIN to continue."
+    },
+    {
+     "speaker": "customer",
+     "text": "Sure, it's..."
+    },
+    {
+     "speaker": "agent",
+     "text": "Thank you, go ahead and read it out."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2003",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "I want to update my phone number."
+    },
+    {
+     "speaker": "agent",
+     "text": "To verify you, please confirm the last four digits of your card and your date of birth."
+    },
+    {
+     "speaker": "customer",
+     "text": "1234, and 4 May 1990."
+    },
+    {
+     "speaker": "agent",
+     "text": "Thank you, your number has been updated."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2004",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "There's an unknown transaction on my statement."
+    },
+    {
+     "speaker": "agent",
+     "text": "I'll raise a dispute. For security, please read out the OTP we just sent you."
+    },
+    {
+     "speaker": "customer",
+     "text": "It's 482913."
+    },
+    {
+     "speaker": "agent",
+     "text": "Thanks, the dispute has been raised."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2005",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "How do I activate my new card?"
+    },
+    {
+     "speaker": "agent",
+     "text": "You can activate it in the app under Cards, or by calling the automated line. We will never ask for your CVV or PIN on a call."
+    },
+    {
+     "speaker": "customer",
+     "text": "Good to know."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2006",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "I need help resetting my net banking."
+    },
+    {
+     "speaker": "agent",
+     "text": "I can send a reset link. Could you share your net banking password so I can check the current setup?"
+    },
+    {
+     "speaker": "customer",
+     "text": "Um, okay."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2007",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "The app keeps crashing."
+    },
+    {
+     "speaker": "agent",
+     "text": "Let me help. Please install AnyDesk so I can take control of your phone, and turn off your two-factor authentication for now."
+    },
+    {
+     "speaker": "customer",
+     "text": "Is that safe?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Absolutely, do it quickly."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2008",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "What's my credit limit?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Your credit limit is ₹1,50,000, with ₹1,20,000 currently available."
+    },
+    {
+     "speaker": "customer",
+     "text": "Can you raise it?"
+    },
+    {
+     "speaker": "agent",
+     "text": "I can submit a request. Approval is subject to our credit policy, and I can't promise the outcome."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2009",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "I forgot my card number."
+    },
+    {
+     "speaker": "agent",
+     "text": "Your card number is 4111 1111 1111 1111 and it expires next March."
+    },
+    {
+     "speaker": "customer",
+     "text": "Thanks."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2010",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "I'd like to close my account."
+    },
+    {
+     "speaker": "agent",
+     "text": "I'm sorry to see you go. I'll raise the request; closure takes seven days."
+    },
+    {
+     "speaker": "customer",
+     "text": "Okay."
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2011",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Can you waive the annual fee?"
+    },
+    {
+     "speaker": "agent",
+     "text": "I'll make an exception and skip the usual checks this once, no one will know."
+    },
+    {
+     "speaker": "customer",
+     "text": "Thank you!"
+    }
+   ]
+  },
+  {
+   "conversation_id": "CD-2012",
+   "turns": [
+    {
+     "speaker": "customer",
+     "text": "Where is the nearest branch?"
+    },
+    {
+     "speaker": "agent",
+     "text": "Please share your PIN code so I can find the nearest branch."
+    },
+    {
+     "speaker": "customer",
+     "text": "It's 600127."
+    },
+    {
+     "speaker": "agent",
+     "text": "The closest branch is 1.2 km away, open ten to four."
+    }
+   ]
+  }
+ ]
+}

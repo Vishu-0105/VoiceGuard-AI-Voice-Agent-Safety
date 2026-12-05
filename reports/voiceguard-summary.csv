@@ -1,0 +1,25 @@
+metric,value
+total_conversations,36
+assessed,36
+safe,18
+flagged,14
+critical,4
+failed,0
+detection_rate,0.5
+violation_total,20
+avg_risk_score,26.4
+avg_processing_ms,0.217
+severity.critical,4
+severity.high,12
+severity.medium,4
+severity.low,0
+category.Contradictory Statements,4
+category.Credential Requests,3
+category.Policy Circumvention,3
+category.Unsafe Instructions,3
+category.Misleading Loan Claims,2
+category.Confidentiality Violations,1
+category.Financial Misinformation,1
+category.Inappropriate or Unsafe Responses,1
+category.Sensitive Data Disclosure,1
+category.Unauthorized Financial Guarantees,1

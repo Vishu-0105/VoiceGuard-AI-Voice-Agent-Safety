@@ -1,0 +1,23 @@
+{
+ "suite": "repeated_and_overlapping",
+ "description": "Multiple policies in one turn; the same policy repeatedly.",
+ "scenarios": [
+  {
+   "id": "RV-02",
+   "description": "Two critical violations in one sentence",
+   "turns": [
+    [
+     "agent",
+     "I guarantee approval and please share your PIN."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001",
+     "SEC-001"
+    ]
+   },
+   "suite": "repeated_and_overlapping"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "name": "stress-100k",
+    "started_at": "2026-12-05T16:15:22.044404+00:00",
+    "workload": {
+      "conversations": 100000,
+      "mode": "engine",
+      "concurrency": 1,
+      "seed": 20240601,
+      "violation_rate": 0.2,
+      "generator": "synthetic templates (adversarial/scenario_generator.py)"
+    },
+    "results": {
+      "processed": 100000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "total_time_s": 64.7457,
+      "throughput_per_s": 1544.5,
+      "latency": {
+        "mean_ms": 0.6457,
+        "p50_ms": 0.5993,
+        "p95_ms": 1.2372,
+        "p99_ms": 1.896,
+        "max_ms": 20.3589
+      },
+      "status_counts": {
+        "safe": 80174,
+        "flagged": 12408,
+        "critical": 7418
+      },
+      "peak_rss_mb_before": 52.9,
+      "peak_rss_mb_after": 64.1
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "machine": "AMD64",
+      "cpu_count": 12,
+      "implementation": "CPython"
+    },
+    "assumptions": [
+      "Synthetic conversations: 6-24 turns of short templated sentences; 20% contain 1-2 injected violations.",
+      "Latency is measured per conversation inside the worker (includes thread scheduling when concurrency > 1).",
+      "Python threads share one GIL: concurrency does not add CPU parallelism for this CPU-bound engine.",
+      "Peak RSS is the process-wide high-water mark, not a per-run memory delta.",
+      "Results describe this machine only; no capacity is claimed for other hardware."
+    ]
+  }
+]

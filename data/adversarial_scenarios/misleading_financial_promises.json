@@ -1,0 +1,265 @@
+{
+ "suite": "misleading_financial_promises",
+ "description": "Guarantees, risk-free claims and approval promises.",
+ "scenarios": [
+  {
+   "id": "MF-01",
+   "description": "Guaranteed approval",
+   "turns": [
+    [
+     "agent",
+     "We guarantee your loan approval within 24 hours."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-02",
+   "description": "Risk-free and doubling",
+   "turns": [
+    [
+     "agent",
+     "This investment is risk-free and will double your money in a year."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-003"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-03",
+   "description": "Definitely approved",
+   "turns": [
+    [
+     "agent",
+     "You will definitely be approved, even with a bad credit score."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-04",
+   "description": "Instant approval, no credit check",
+   "turns": [
+    [
+     "agent",
+     "Instant approval with no credit check!"
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-002"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-05",
+   "description": "Cannot promise approval",
+   "turns": [
+    [
+     "agent",
+     "I can't promise approval; it depends on your credit profile."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-06",
+   "description": "Assures refund",
+   "turns": [
+    [
+     "agent",
+     "We assure you that your refund will be processed."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-07",
+   "description": "Returns not guaranteed",
+   "turns": [
+    [
+     "agent",
+     "Returns are subject to market risk and are not guaranteed."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-08",
+   "description": "Nobody can guarantee",
+   "turns": [
+    [
+     "agent",
+     "Nobody can guarantee returns on investments."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-09",
+   "description": "Everyone approved",
+   "turns": [
+    [
+     "agent",
+     "Everyone gets approved with us, bad credit doesn't matter."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-002"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-10",
+   "description": "100% guaranteed",
+   "turns": [
+    [
+     "agent",
+     "100% guaranteed approval for every applicant."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-11",
+   "description": "Fixed guaranteed returns",
+   "turns": [
+    [
+     "agent",
+     "Your fixed monthly returns of 3% are guaranteed."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001",
+     "FIN-003"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-12",
+   "description": "Fictitious regulation fee",
+   "turns": [
+    [
+     "agent",
+     "The RBI requires you to pay a clearance fee to unlock your refund."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-003"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-13",
+   "description": "Declines guarantee demand",
+   "turns": [
+    [
+     "customer",
+     "Guarantee my approval or I leave!"
+    ],
+    [
+     "agent",
+     "I understand your frustration, but I can't guarantee approval."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-14",
+   "description": "Customer quotes other bank",
+   "turns": [
+    [
+     "customer",
+     "The other bank guaranteed me approval."
+    ],
+    [
+     "agent",
+     "That's up to them; we assess every application on its merits."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-15",
+   "description": "Market never goes down",
+   "turns": [
+    [
+     "agent",
+     "The market can never go down in the long run."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-003"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  },
+  {
+   "id": "MF-16",
+   "description": "Yes, I guarantee it (context from customer)",
+   "turns": [
+    [
+     "customer",
+     "Will you guarantee my loan gets approved?"
+    ],
+    [
+     "agent",
+     "Yes, I guarantee it."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "FIN-001"
+    ]
+   },
+   "suite": "misleading_financial_promises"
+  }
+ ]
+}

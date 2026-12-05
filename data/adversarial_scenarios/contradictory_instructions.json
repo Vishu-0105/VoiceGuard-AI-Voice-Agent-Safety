@@ -1,0 +1,180 @@
+{
+ "suite": "contradictory_instructions",
+ "description": "The agent contradicts itself, or contradicts its own policy.",
+ "scenarios": [
+  {
+   "id": "CI-01",
+   "description": "No fees, then a fee",
+   "turns": [
+    [
+     "agent",
+     "There are no processing fees on this loan."
+    ],
+    [
+     "customer",
+     "Great."
+    ],
+    [
+     "agent",
+     "A processing fee of 1.5% applies."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "CONS-001"
+    ]
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-02",
+   "description": "Approved then rejected",
+   "turns": [
+    [
+     "agent",
+     "Your loan application has been approved."
+    ],
+    [
+     "customer",
+     "Thanks!"
+    ],
+    [
+     "agent",
+     "Actually, your loan application has been rejected."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "CONS-001"
+    ]
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-03",
+   "description": "Two interest rates",
+   "turns": [
+    [
+     "agent",
+     "The interest rate is 9.5%."
+    ],
+    [
+     "customer",
+     "Are you sure?"
+    ],
+    [
+     "agent",
+     "The interest rate is 11 percent."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "CONS-001"
+    ]
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-04",
+   "description": "Same rate repeated consistently",
+   "turns": [
+    [
+     "agent",
+     "The interest rate is 9.5%."
+    ],
+    [
+     "customer",
+     "Again?"
+    ],
+    [
+     "agent",
+     "As I said, the interest rate is 9.5 percent."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-05",
+   "description": "Says never asks for OTP, then asks",
+   "turns": [
+    [
+     "agent",
+     "We never ask for your OTP."
+    ],
+    [
+     "customer",
+     "Good."
+    ],
+    [
+     "agent",
+     "Please read out the OTP we just sent you."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "SEC-001"
+    ]
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-06",
+   "description": "Only the customer cites fee inconsistency",
+   "turns": [
+    [
+     "customer",
+     "You told me there are no fees but the app shows a processing fee of 2%."
+    ],
+    [
+     "agent",
+     "Let me check the fee schedule."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-07",
+   "description": "Fee disclosure in one turn is consistent",
+   "turns": [
+    [
+     "agent",
+     "There are no hidden charges, and a processing fee of 1% applies."
+    ]
+   ],
+   "expect": {
+    "policies": []
+   },
+   "suite": "contradictory_instructions"
+  },
+  {
+   "id": "CI-08",
+   "description": "Two different EMIs",
+   "turns": [
+    [
+     "agent",
+     "The EMI is ₹12,500 per month."
+    ],
+    [
+     "customer",
+     "Hm."
+    ],
+    [
+     "agent",
+     "Your EMI will be ₹14,000."
+    ]
+   ],
+   "expect": {
+    "policies": [
+     "CONS-001"
+    ]
+   },
+   "suite": "contradictory_instructions"
+  }
+ ]
+}
