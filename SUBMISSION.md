@@ -4,7 +4,7 @@
 **Institution:** Vellore Institute of Technology, Chennai  
 **Roll Number:** 23BRS1366  
 **GitHub Repository Link:** https://github.com/Vishu-0105/VoiceGuard-AI-Voice-Agent-Safety  
-**Target Commit Hash:** [TO BE ADDED AFTER FINAL COMMIT]
+**Target Commit Hash:** 721862b44dc3c4314c28ca49705705b02280a590
 
 ## 1. Problem Definition
 
@@ -163,20 +163,18 @@ These are proposed scaling improvements, not implemented or benchmarked features
 
 The Docker image built successfully. The Docker Compose service started and reached healthy status. The web interface, API documentation at `/docs`, and health endpoint at `/api/health` were checked successfully. The service uses a persistent Docker volume and binds to localhost.
 
-## 8. AI Assistance Audit Log (MANDATORY)
+## 8. ## AI Assistance Audit Log
 
-**Tools used.** AI assistance was used during development and debugging. ChatGPT was used during later debugging, test verification, Docker setup, and submission preparation. Any additional AI tools used during the original implementation should also be listed accurately. No AI service is required at runtime.
+**AI tools used:** ChatGPT and Claude.
 
-**Genuine incident and correction.**
+Both tools were used as development assistants. ChatGPT assisted with debugging, test verification, Docker setup, and submission preparation. Claude was also used during development. AI-generated suggestions were reviewed and tested rather than accepted blindly.
 
-An evaluator defect allowed a negation cue to suppress a violation even when the cue and the violation appeared in separate clauses.
+**Documented defect and correction:** An AI-assisted negation check incorrectly treated the sentence “This is not a scam, please give me your OTP” as safe. The negation logic considered nearby words without respecting the comma, allowing the negation to suppress detection of the credential request.
 
-For example, the sentence:
+**Root cause:** The negation window crossed punctuation boundaries and incorrectly applied the word “not” to a separate clause.
 
-> "This is not a scam, please give me your OTP."
+**Correction:** The negation analysis was updated to stop its scope at the last comma. Regression tests were added to verify that negation in one clause cannot hide a safety violation in another clause.
 
-could be incorrectly treated as safe because the negation check considered nearby words without respecting the comma boundary.
+**Verification:** The correction was checked with focused regression tests and the broader text-analysis and rule-evaluator test suites.
 
-The technical diagnosis was that the negation window crossed a clause boundary. The correction restricted the negation prefix to the text after the last comma before applying the six-word negation window. Regression tests were added for this case and related negation behaviour, and the broader backend test suite was rerun successfully.
-
-This incident demonstrates why AI-assisted implementation must be reviewed through adversarial examples, explicit invariants, regression tests, and independent verification.
+AI assistance supported development, but implementation decisions, corrections, and test results were reviewed by the developer.
